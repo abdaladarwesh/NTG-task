@@ -1,0 +1,236 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* border : 1px solid red */
+}
+
+nav{
+    background-color: #212121;
+    height: 7vh;
+    display: flex;
+    align-items: center;
+    padding: 0px 2%;
+    justify-content: space-between;
+    color: white;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 300ms;
+}
+
+
+nav ul li a:hover{
+    color: #fea511;
+}
+
+header{
+    background-image: url("Images/bg.jpg") ;
+    height: 78vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    z-index: 0;
+    color: white;
+}
+
+header::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.362);
+    z-index: -1;
+}
+
+
+header h1{
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+header p{
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+
+.btns button:first-child, button:nth-child(2){
+    box-sizing: content-box;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    box-shadow: 0px 15px 20px 1px rgba(0, 0, 0, 0.09);
+    transition: 300ms;
+}
+
+.btns button:first-child:hover, button:nth-child(2):hover{
+    box-shadow: 0px 15px 20px 1px rgba(0, 0, 0, 0.253);
+    transform: translateY(-5px);
+}
+
+.btns button:nth-child(2):hover{
+    background-color: #fea511;
+}
+
+.btns button:first-child{
+    background-color: #fea511;
+    border: 2px solid #fea511;
+}
+
+.btns button:nth-child(2){
+    background-color: transparent;
+    border: 2px solid white;
+}
+
+.arrow{
+    position: absolute;
+    font-size: 30px;
+    bottom: 0;
+    animation-name: upAndDown;
+    animation-duration: 2s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+}
+
+@keyframes upAndDown {
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-20px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+.features{
+    display: flex;
+    height: 40vh;
+    margin-top: 5vh;
+    background-color: #f4f4f4;
+    align-items: center;
+    justify-content: space-around;
+    padding: 4.7% 0px;
+}
+
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.circle{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #fea511;
+}
+
+.cards{
+    padding: 2.5% 0px;
+    display: flex;
+    height: 70vh;
+    justify-content: space-around;
+}
+
+.card{
+    height: 100%;
+    width: 23vw;
+    transition: 300ms;
+    box-shadow: 0px 0px 50px 1px rgba(0, 0, 0, 0.105);
+}
+
+.card img{
+    width: 100%;
+    object-fit: cover;
+    height: 70%;
+}
+
+.content{
+    display: flex;
+    height: 30%;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px 10px;
+}
+
+.content button{
+    background-color: #4dadfd;
+    border: none;
+    color: white;
+    width: fit-content;
+    padding: 9px 20px;
+}
+
+.card:hover{
+    transform: scale(107%);
+}
+
+footer{
+    height: 10vh;
+    background-color: #222222;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+@media (max-width: 767px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav {
+        height: fit-content;
+        padding: 10px 2%;
+    }
+
+    .features{
+        flex-direction: column;
+        height: fit-content;
+        padding: 10% 0px;
+        justify-content: space-between;
+        gap: 2rem;
+    }
+
+    .cards{
+        flex-direction: column;
+        align-items: center;
+        height: fit-content;
+        gap: 2rem;
+    }
+
+    .content{
+        gap: 1rem;
+    }
+
+    .card{
+            width: 80vw;
+
+    }
+
+
+}
